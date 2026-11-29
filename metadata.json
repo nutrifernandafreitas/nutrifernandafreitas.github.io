@@ -1,0 +1,8 @@
+{
+  "name": "Fernanda Freitas - Nutricionista",
+  "description": "Atendimento nutricional 100% online focado em Saúde da Mulher e Comportamento Alimentar, sem dietas restritivas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
